@@ -1,0 +1,241 @@
+buildingId,name,lat,lon,hour,timestamp,state,baselineKW,actualKW,deltaKW,reason,earnedUSD
+B01,Halsey Court,40.7712,-73.954,0,2026-07-22T00:00:00,run,129.6,129.6,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,1,2026-07-22T01:00:00,run,121.2,121.2,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,2,2026-07-22T02:00:00,run,117.0,117.0,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,3,2026-07-22T03:00:00,run,115.0,115.0,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,4,2026-07-22T04:00:00,run,117.0,117.0,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,5,2026-07-22T05:00:00,run,125.4,125.4,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,6,2026-07-22T06:00:00,run,142.1,142.1,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,7,2026-07-22T07:00:00,run,154.7,154.7,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,8,2026-07-22T08:00:00,run,158.8,158.8,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,9,2026-07-22T09:00:00,run,163.0,163.0,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,10,2026-07-22T10:00:00,run,171.4,171.4,0.0,Grid busy · no event this hour · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,11,2026-07-22T11:00:00,run,179.7,179.7,0.0,Grid busy · no event this hour · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,12,2026-07-22T12:00:00,shift,188.1,200.1,-12.0,Pre-cooling now so the building can curtail at 2 pm,0.0
+B01,Halsey Court,40.7712,-73.954,13,2026-07-22T13:00:00,shift,194.4,206.4,-12.0,Pre-cooling now so the building can curtail at 2 pm,0.0
+B01,Halsey Court,40.7712,-73.954,14,2026-07-22T14:00:00,curtail,200.6,160.3,40.3,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,15.72
+B01,Halsey Court,40.7712,-73.954,15,2026-07-22T15:00:00,curtail,204.8,164.5,40.3,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,18.94
+B01,Halsey Court,40.7712,-73.954,16,2026-07-22T16:00:00,curtail,209.0,168.7,40.3,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,21.76
+B01,Halsey Court,40.7712,-73.954,17,2026-07-22T17:00:00,curtail,206.9,166.6,40.3,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,22.57
+B01,Halsey Court,40.7712,-73.954,18,2026-07-22T18:00:00,run,202.7,202.7,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B01,Halsey Court,40.7712,-73.954,19,2026-07-22T19:00:00,run,192.3,192.3,0.0,Grid busy · no event this hour · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,20,2026-07-22T20:00:00,run,175.6,175.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,21,2026-07-22T21:00:00,run,158.8,158.8,0.0,Grid busy · no event this hour · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,22,2026-07-22T22:00:00,run,146.3,146.3,0.0,Grid calm · run as usual,0.0
+B01,Halsey Court,40.7712,-73.954,23,2026-07-22T23:00:00,run,135.8,135.8,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,0,2026-07-22T00:00:00,run,95.2,95.2,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,1,2026-07-22T01:00:00,run,89.8,89.8,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,2,2026-07-22T02:00:00,run,87.0,87.0,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,3,2026-07-22T03:00:00,run,87.0,87.0,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,4,2026-07-22T04:00:00,run,89.8,89.8,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,5,2026-07-22T05:00:00,run,103.4,103.4,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,6,2026-07-22T06:00:00,run,136.0,136.0,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,7,2026-07-22T07:00:00,run,185.0,185.0,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,8,2026-07-22T08:00:00,run,231.2,231.2,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,9,2026-07-22T09:00:00,run,253.0,253.0,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,10,2026-07-22T10:00:00,run,263.8,263.8,0.0,Grid busy · no event this hour · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,11,2026-07-22T11:00:00,run,269.3,269.3,0.0,Grid busy · no event this hour · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,12,2026-07-22T12:00:00,shift,272.0,291.2,-19.2,Pre-cooling now so the building can curtail at 2 pm,0.0
+B02,Mercer Lofts,40.7245,-74.0005,13,2026-07-22T13:00:00,shift,272.0,291.2,-19.2,Pre-cooling now so the building can curtail at 2 pm,0.0
+B02,Mercer Lofts,40.7245,-74.0005,14,2026-07-22T14:00:00,curtail,269.3,227.0,42.3,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,16.5
+B02,Mercer Lofts,40.7245,-74.0005,15,2026-07-22T15:00:00,curtail,266.6,224.3,42.3,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,19.88
+B02,Mercer Lofts,40.7245,-74.0005,16,2026-07-22T16:00:00,curtail,258.4,216.1,42.3,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,22.84
+B02,Mercer Lofts,40.7245,-74.0005,17,2026-07-22T17:00:00,curtail,239.4,197.1,42.3,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,23.69
+B02,Mercer Lofts,40.7245,-74.0005,18,2026-07-22T18:00:00,run,195.8,195.8,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B02,Mercer Lofts,40.7245,-74.0005,19,2026-07-22T19:00:00,run,149.6,149.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,20,2026-07-22T20:00:00,run,122.4,122.4,0.0,Grid busy · no event this hour · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,21,2026-07-22T21:00:00,run,108.8,108.8,0.0,Grid busy · no event this hour · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,22,2026-07-22T22:00:00,run,100.6,100.6,0.0,Grid calm · run as usual,0.0
+B02,Mercer Lofts,40.7245,-74.0005,23,2026-07-22T23:00:00,run,97.9,97.9,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,0,2026-07-22T00:00:00,run,134.4,134.4,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,1,2026-07-22T01:00:00,run,126.7,126.7,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,2,2026-07-22T02:00:00,run,122.9,122.9,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,3,2026-07-22T03:00:00,run,122.9,122.9,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,4,2026-07-22T04:00:00,run,126.7,126.7,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,5,2026-07-22T05:00:00,run,145.9,145.9,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,6,2026-07-22T06:00:00,run,192.0,192.0,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,7,2026-07-22T07:00:00,run,261.1,261.1,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,8,2026-07-22T08:00:00,run,326.4,326.4,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,9,2026-07-22T09:00:00,run,357.1,357.1,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,10,2026-07-22T10:00:00,run,372.5,372.5,0.0,Grid busy · no event this hour · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,11,2026-07-22T11:00:00,run,380.2,380.2,0.0,Grid busy · no event this hour · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,12,2026-07-22T12:00:00,shift,384.0,408.8,-24.8,Pre-cooling now so the building can curtail at 2 pm,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,13,2026-07-22T13:00:00,shift,384.0,408.8,-24.8,Pre-cooling now so the building can curtail at 2 pm,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,14,2026-07-22T14:00:00,curtail,380.2,312.3,67.9,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,26.48
+B03,Tenth Avenue Studios,40.746,-74.003,15,2026-07-22T15:00:00,curtail,376.3,308.4,67.9,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,31.91
+B03,Tenth Avenue Studios,40.746,-74.003,16,2026-07-22T16:00:00,curtail,364.8,296.9,67.9,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,36.67
+B03,Tenth Avenue Studios,40.746,-74.003,17,2026-07-22T17:00:00,curtail,337.9,270.0,67.9,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,38.02
+B03,Tenth Avenue Studios,40.746,-74.003,18,2026-07-22T18:00:00,run,276.5,276.5,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B03,Tenth Avenue Studios,40.746,-74.003,19,2026-07-22T19:00:00,run,211.2,211.2,0.0,Grid busy · no event this hour · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,20,2026-07-22T20:00:00,run,172.8,172.8,0.0,Grid busy · no event this hour · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,21,2026-07-22T21:00:00,run,153.6,153.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,22,2026-07-22T22:00:00,run,142.1,142.1,0.0,Grid calm · run as usual,0.0
+B03,Tenth Avenue Studios,40.746,-74.003,23,2026-07-22T23:00:00,run,138.2,138.2,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,0,2026-07-22T00:00:00,run,111.9,111.9,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,1,2026-07-22T01:00:00,run,104.7,104.7,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,2,2026-07-22T02:00:00,run,101.1,101.1,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,3,2026-07-22T03:00:00,run,99.3,99.3,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,4,2026-07-22T04:00:00,run,101.1,101.1,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,5,2026-07-22T05:00:00,run,108.3,108.3,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,6,2026-07-22T06:00:00,run,122.7,122.7,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,7,2026-07-22T07:00:00,run,133.6,133.6,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,8,2026-07-22T08:00:00,run,137.2,137.2,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,9,2026-07-22T09:00:00,run,140.8,140.8,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,10,2026-07-22T10:00:00,run,148.0,148.0,0.0,Grid busy · no event this hour · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,11,2026-07-22T11:00:00,run,155.2,155.2,0.0,Grid busy · no event this hour · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,12,2026-07-22T12:00:00,shift,162.5,172.9,-10.4,Pre-cooling now so the building can curtail at 2 pm,0.0
+B04,Riverside Terrace,40.793,-73.975,13,2026-07-22T13:00:00,shift,167.9,178.3,-10.4,Pre-cooling now so the building can curtail at 2 pm,0.0
+B04,Riverside Terrace,40.793,-73.975,14,2026-07-22T14:00:00,curtail,173.3,144.8,28.5,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,11.12
+B04,Riverside Terrace,40.793,-73.975,15,2026-07-22T15:00:00,curtail,176.9,148.4,28.5,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,13.4
+B04,Riverside Terrace,40.793,-73.975,16,2026-07-22T16:00:00,curtail,180.5,152.0,28.5,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,15.39
+B04,Riverside Terrace,40.793,-73.975,17,2026-07-22T17:00:00,curtail,178.7,150.2,28.5,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,15.96
+B04,Riverside Terrace,40.793,-73.975,18,2026-07-22T18:00:00,run,175.1,175.1,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B04,Riverside Terrace,40.793,-73.975,19,2026-07-22T19:00:00,run,166.1,166.1,0.0,Grid busy · no event this hour · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,20,2026-07-22T20:00:00,run,151.6,151.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,21,2026-07-22T21:00:00,run,137.2,137.2,0.0,Grid busy · no event this hour · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,22,2026-07-22T22:00:00,run,126.3,126.3,0.0,Grid calm · run as usual,0.0
+B04,Riverside Terrace,40.793,-73.975,23,2026-07-22T23:00:00,run,117.3,117.3,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,0,2026-07-22T00:00:00,run,94.2,94.2,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,1,2026-07-22T01:00:00,run,88.2,88.2,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,2,2026-07-22T02:00:00,run,85.1,85.1,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,3,2026-07-22T03:00:00,run,83.6,83.6,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,4,2026-07-22T04:00:00,run,85.1,85.1,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,5,2026-07-22T05:00:00,run,91.2,91.2,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,6,2026-07-22T06:00:00,run,103.4,103.4,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,7,2026-07-22T07:00:00,run,112.5,112.5,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,8,2026-07-22T08:00:00,run,115.5,115.5,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,9,2026-07-22T09:00:00,run,118.6,118.6,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,10,2026-07-22T10:00:00,run,124.6,124.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,11,2026-07-22T11:00:00,run,130.7,130.7,0.0,Grid busy · no event this hour · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,12,2026-07-22T12:00:00,shift,136.8,145.6,-8.8,Pre-cooling now so the building can curtail at 2 pm,0.0
+B05,Lenox Commons,40.808,-73.945,13,2026-07-22T13:00:00,shift,141.4,150.2,-8.8,Pre-cooling now so the building can curtail at 2 pm,0.0
+B05,Lenox Commons,40.808,-73.945,14,2026-07-22T14:00:00,curtail,145.9,122.7,23.2,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,9.05
+B05,Lenox Commons,40.808,-73.945,15,2026-07-22T15:00:00,curtail,149.0,125.8,23.2,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,10.9
+B05,Lenox Commons,40.808,-73.945,16,2026-07-22T16:00:00,curtail,152.0,128.8,23.2,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,12.53
+B05,Lenox Commons,40.808,-73.945,17,2026-07-22T17:00:00,curtail,150.5,127.3,23.2,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,12.99
+B05,Lenox Commons,40.808,-73.945,18,2026-07-22T18:00:00,run,147.4,147.4,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B05,Lenox Commons,40.808,-73.945,19,2026-07-22T19:00:00,run,139.8,139.8,0.0,Grid busy · no event this hour · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,20,2026-07-22T20:00:00,run,127.7,127.7,0.0,Grid busy · no event this hour · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,21,2026-07-22T21:00:00,run,115.5,115.5,0.0,Grid busy · no event this hour · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,22,2026-07-22T22:00:00,run,106.4,106.4,0.0,Grid calm · run as usual,0.0
+B05,Lenox Commons,40.808,-73.945,23,2026-07-22T23:00:00,run,98.8,98.8,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,0,2026-07-22T00:00:00,run,156.8,156.8,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,1,2026-07-22T01:00:00,run,147.8,147.8,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,2,2026-07-22T02:00:00,run,143.4,143.4,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,3,2026-07-22T03:00:00,run,143.4,143.4,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,4,2026-07-22T04:00:00,run,147.8,147.8,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,5,2026-07-22T05:00:00,run,170.2,170.2,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,6,2026-07-22T06:00:00,run,224.0,224.0,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,7,2026-07-22T07:00:00,run,304.6,304.6,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,8,2026-07-22T08:00:00,run,380.8,380.8,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,9,2026-07-22T09:00:00,run,416.6,416.6,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,10,2026-07-22T10:00:00,run,434.6,434.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,11,2026-07-22T11:00:00,run,443.5,443.5,0.0,Grid busy · no event this hour · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,12,2026-07-22T12:00:00,shift,448.0,476.0,-28.0,Pre-cooling now so the building can curtail at 2 pm,0.0
+B06,Park and 36th,40.748,-73.978,13,2026-07-22T13:00:00,shift,448.0,476.0,-28.0,Pre-cooling now so the building can curtail at 2 pm,0.0
+B06,Park and 36th,40.748,-73.978,14,2026-07-22T14:00:00,curtail,443.5,365.1,78.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,30.58
+B06,Park and 36th,40.748,-73.978,15,2026-07-22T15:00:00,curtail,439.0,360.6,78.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,36.85
+B06,Park and 36th,40.748,-73.978,16,2026-07-22T16:00:00,curtail,425.6,347.2,78.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,42.34
+B06,Park and 36th,40.748,-73.978,17,2026-07-22T17:00:00,curtail,394.2,315.8,78.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,43.9
+B06,Park and 36th,40.748,-73.978,18,2026-07-22T18:00:00,run,322.6,322.6,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B06,Park and 36th,40.748,-73.978,19,2026-07-22T19:00:00,run,246.4,246.4,0.0,Grid busy · no event this hour · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,20,2026-07-22T20:00:00,run,201.6,201.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,21,2026-07-22T21:00:00,run,179.2,179.2,0.0,Grid busy · no event this hour · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,22,2026-07-22T22:00:00,run,165.8,165.8,0.0,Grid calm · run as usual,0.0
+B06,Park and 36th,40.748,-73.978,23,2026-07-22T23:00:00,run,161.3,161.3,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,0,2026-07-22T00:00:00,run,82.5,82.5,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,1,2026-07-22T01:00:00,run,77.1,77.1,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,2,2026-07-22T02:00:00,run,74.5,74.5,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,3,2026-07-22T03:00:00,run,73.2,73.2,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,4,2026-07-22T04:00:00,run,74.5,74.5,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,5,2026-07-22T05:00:00,run,79.8,79.8,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,6,2026-07-22T06:00:00,run,90.4,90.4,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,7,2026-07-22T07:00:00,run,98.4,98.4,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,8,2026-07-22T08:00:00,run,101.1,101.1,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,9,2026-07-22T09:00:00,run,103.7,103.7,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,10,2026-07-22T10:00:00,run,109.1,109.1,0.0,Grid busy · no event this hour · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,11,2026-07-22T11:00:00,run,114.4,114.4,0.0,Grid busy · no event this hour · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,12,2026-07-22T12:00:00,shift,119.7,127.7,-8.0,Pre-cooling now so the building can curtail at 2 pm,0.0
+B07,Gramercy House,40.737,-73.985,13,2026-07-22T13:00:00,shift,123.7,131.7,-8.0,Pre-cooling now so the building can curtail at 2 pm,0.0
+B07,Gramercy House,40.737,-73.985,14,2026-07-22T14:00:00,curtail,127.7,103.3,24.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,9.52
+B07,Gramercy House,40.737,-73.985,15,2026-07-22T15:00:00,curtail,130.3,105.9,24.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,11.47
+B07,Gramercy House,40.737,-73.985,16,2026-07-22T16:00:00,curtail,133.0,108.6,24.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,13.18
+B07,Gramercy House,40.737,-73.985,17,2026-07-22T17:00:00,curtail,131.7,107.3,24.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,13.66
+B07,Gramercy House,40.737,-73.985,18,2026-07-22T18:00:00,run,129.0,129.0,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B07,Gramercy House,40.737,-73.985,19,2026-07-22T19:00:00,run,122.4,122.4,0.0,Grid busy · no event this hour · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,20,2026-07-22T20:00:00,run,111.7,111.7,0.0,Grid busy · no event this hour · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,21,2026-07-22T21:00:00,run,101.1,101.1,0.0,Grid busy · no event this hour · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,22,2026-07-22T22:00:00,run,93.1,93.1,0.0,Grid calm · run as usual,0.0
+B07,Gramercy House,40.737,-73.985,23,2026-07-22T23:00:00,run,86.5,86.5,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,0,2026-07-22T00:00:00,run,179.2,179.2,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,1,2026-07-22T01:00:00,run,169.0,169.0,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,2,2026-07-22T02:00:00,run,163.8,163.8,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,3,2026-07-22T03:00:00,run,163.8,163.8,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,4,2026-07-22T04:00:00,run,169.0,169.0,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,5,2026-07-22T05:00:00,run,194.6,194.6,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,6,2026-07-22T06:00:00,run,256.0,256.0,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,7,2026-07-22T07:00:00,run,348.2,348.2,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,8,2026-07-22T08:00:00,run,435.2,435.2,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,9,2026-07-22T09:00:00,run,476.2,476.2,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,10,2026-07-22T10:00:00,run,496.6,496.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,11,2026-07-22T11:00:00,run,506.9,506.9,0.0,Grid busy · no event this hour · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,12,2026-07-22T12:00:00,shift,512.0,544.0,-32.0,Pre-cooling now so the building can curtail at 2 pm,0.0
+B08,Midtown Exchange,40.756,-73.983,13,2026-07-22T13:00:00,shift,512.0,544.0,-32.0,Pre-cooling now so the building can curtail at 2 pm,0.0
+B08,Midtown Exchange,40.756,-73.983,14,2026-07-22T14:00:00,curtail,506.9,420.5,86.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,33.7
+B08,Midtown Exchange,40.756,-73.983,15,2026-07-22T15:00:00,curtail,501.8,415.4,86.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,40.61
+B08,Midtown Exchange,40.756,-73.983,16,2026-07-22T16:00:00,curtail,486.4,400.0,86.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,46.66
+B08,Midtown Exchange,40.756,-73.983,17,2026-07-22T17:00:00,curtail,450.6,364.2,86.4,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,48.38
+B08,Midtown Exchange,40.756,-73.983,18,2026-07-22T18:00:00,run,368.6,368.6,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B08,Midtown Exchange,40.756,-73.983,19,2026-07-22T19:00:00,run,281.6,281.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,20,2026-07-22T20:00:00,run,230.4,230.4,0.0,Grid busy · no event this hour · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,21,2026-07-22T21:00:00,run,204.8,204.8,0.0,Grid busy · no event this hour · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,22,2026-07-22T22:00:00,run,189.4,189.4,0.0,Grid calm · run as usual,0.0
+B08,Midtown Exchange,40.756,-73.983,23,2026-07-22T23:00:00,run,184.3,184.3,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,0,2026-07-22T00:00:00,run,106.0,106.0,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,1,2026-07-22T01:00:00,run,99.2,99.2,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,2,2026-07-22T02:00:00,run,95.8,95.8,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,3,2026-07-22T03:00:00,run,94.1,94.1,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,4,2026-07-22T04:00:00,run,95.8,95.8,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,5,2026-07-22T05:00:00,run,102.6,102.6,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,6,2026-07-22T06:00:00,run,116.3,116.3,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,7,2026-07-22T07:00:00,run,126.5,126.5,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,8,2026-07-22T08:00:00,run,130.0,130.0,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,9,2026-07-22T09:00:00,run,133.4,133.4,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,10,2026-07-22T10:00:00,run,140.2,140.2,0.0,Grid busy · no event this hour · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,11,2026-07-22T11:00:00,run,147.1,147.1,0.0,Grid busy · no event this hour · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,12,2026-07-22T12:00:00,shift,153.9,163.5,-9.6,Pre-cooling now so the building can curtail at 2 pm,0.0
+B09,Fort Washington Gardens,40.847,-73.938,13,2026-07-22T13:00:00,shift,159.0,168.6,-9.6,Pre-cooling now so the building can curtail at 2 pm,0.0
+B09,Fort Washington Gardens,40.847,-73.938,14,2026-07-22T14:00:00,curtail,164.2,138.4,25.8,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,10.06
+B09,Fort Washington Gardens,40.847,-73.938,15,2026-07-22T15:00:00,curtail,167.6,141.8,25.8,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,12.13
+B09,Fort Washington Gardens,40.847,-73.938,16,2026-07-22T16:00:00,curtail,171.0,145.2,25.8,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,13.93
+B09,Fort Washington Gardens,40.847,-73.938,17,2026-07-22T17:00:00,curtail,169.3,143.5,25.8,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,14.45
+B09,Fort Washington Gardens,40.847,-73.938,18,2026-07-22T18:00:00,run,165.9,165.9,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B09,Fort Washington Gardens,40.847,-73.938,19,2026-07-22T19:00:00,run,157.3,157.3,0.0,Grid busy · no event this hour · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,20,2026-07-22T20:00:00,run,143.6,143.6,0.0,Grid busy · no event this hour · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,21,2026-07-22T21:00:00,run,130.0,130.0,0.0,Grid busy · no event this hour · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,22,2026-07-22T22:00:00,run,119.7,119.7,0.0,Grid calm · run as usual,0.0
+B09,Fort Washington Gardens,40.847,-73.938,23,2026-07-22T23:00:00,run,111.2,111.2,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,0,2026-07-22T00:00:00,run,112.0,112.0,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,1,2026-07-22T01:00:00,run,105.6,105.6,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,2,2026-07-22T02:00:00,run,102.4,102.4,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,3,2026-07-22T03:00:00,run,102.4,102.4,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,4,2026-07-22T04:00:00,run,105.6,105.6,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,5,2026-07-22T05:00:00,run,121.6,121.6,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,6,2026-07-22T06:00:00,run,160.0,160.0,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,7,2026-07-22T07:00:00,run,217.6,217.6,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,8,2026-07-22T08:00:00,run,272.0,272.0,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,9,2026-07-22T09:00:00,run,297.6,297.6,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,10,2026-07-22T10:00:00,run,310.4,310.4,0.0,Grid busy · no event this hour · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,11,2026-07-22T11:00:00,run,316.8,316.8,0.0,Grid busy · no event this hour · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,12,2026-07-22T12:00:00,shift,320.0,340.8,-20.8,Pre-cooling now so the building can curtail at 2 pm,0.0
+B10,Pearl Street Offices,40.706,-74.008,13,2026-07-22T13:00:00,shift,320.0,340.8,-20.8,Pre-cooling now so the building can curtail at 2 pm,0.0
+B10,Pearl Street Offices,40.706,-74.008,14,2026-07-22T14:00:00,curtail,316.8,259.8,57.0,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,22.23
+B10,Pearl Street Offices,40.706,-74.008,15,2026-07-22T15:00:00,curtail,313.6,256.6,57.0,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,26.79
+B10,Pearl Street Offices,40.706,-74.008,16,2026-07-22T16:00:00,curtail,304.0,247.0,57.0,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,30.78
+B10,Pearl Street Offices,40.706,-74.008,17,2026-07-22T17:00:00,curtail,281.6,224.6,57.0,Con Ed event 2–6 pm · pre-cooled 12–2 pm · within comfort limits,31.92
+B10,Pearl Street Offices,40.706,-74.008,18,2026-07-22T18:00:00,run,230.4,230.4,0.0,"Event over · back to normal, slow ramp to avoid a rebound peak",0.0
+B10,Pearl Street Offices,40.706,-74.008,19,2026-07-22T19:00:00,run,176.0,176.0,0.0,Grid busy · no event this hour · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,20,2026-07-22T20:00:00,run,144.0,144.0,0.0,Grid busy · no event this hour · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,21,2026-07-22T21:00:00,run,128.0,128.0,0.0,Grid busy · no event this hour · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,22,2026-07-22T22:00:00,run,118.4,118.4,0.0,Grid calm · run as usual,0.0
+B10,Pearl Street Offices,40.706,-74.008,23,2026-07-22T23:00:00,run,115.2,115.2,0.0,Grid calm · run as usual,0.0

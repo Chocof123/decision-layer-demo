@@ -1,0 +1,11 @@
+buildingId,name,type,neighborhood,lat,lon,tier,sqft,flexKW,pledgedKW,emissions_tCO2e,limit2024,limit2030
+B01,Halsey Court,multifamily,Upper East Side,40.7712,-73.954,2,110000,50,42,720,742,448
+B02,Mercer Lofts,office,SoHo,40.7245,-74.0005,2,85000,54,45,777,719,385
+B03,Tenth Avenue Studios,office,Chelsea,40.746,-74.003,2,120000,82,70,934,1015,544
+B04,Riverside Terrace,multifamily,Upper West Side,40.793,-73.975,2,95000,36,30,609,641,387
+B05,Lenox Commons,multifamily,Harlem,40.808,-73.945,1,80000,30,25,313,540,326
+B06,Park and 36th,office,Murray Hill,40.748,-73.978,2,140000,90,80,1243,1184,634
+B07,Gramercy House,multifamily,Gramercy,40.737,-73.985,2,70000,30,26,425,472,285
+B08,Midtown Exchange,office,Midtown,40.756,-73.983,2,160000,105,90,1381,1354,725
+B09,Fort Washington Gardens,multifamily,Washington Heights,40.847,-73.938,1,90000,33,28,334,608,366
+B10,Pearl Street Offices,office,Financial District,40.706,-74.008,2,100000,68,60,897,846,453
