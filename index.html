@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decision Layer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <a class="logo" href="#home"><i>D</i>Decision Layer</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#home" data-r="home">Overview</a>
+      <a href="#fit" data-r="fit">Check your building</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a href="#control-room" data-r="control-room">Control room</a>
+      <a href="#building-b01" data-r="building">My building</a>
+      <a href="#bidding" data-r="bidding">Bidding</a>
+      <a href="#ll97" data-r="ll97">LL97 plan</a>
+      <a href="#market" data-r="market">Compute market</a>
+    </nav>
+    <div class="who" id="who"></div>
+  </div>
+</header>
+<main id="view" tabindex="-1"><div class="wrap"><p class="muted">Loading Decision Layer…</p></div></main>
+<div id="modal"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
